@@ -18,7 +18,7 @@
 ![image](https://github.com/user-attachments/assets/36baf36a-e207-4a5f-98e1-465c838d3fb1)
 
 ## Основные функциональные сценарии
-![image](https://github.com/user-attachments/assets/2dc3157e-9ce9-4c80-b0d1-8024ec85d996)
+![image](https://github.com/user-attachments/assets/8c12ea7f-2d98-4fe6-83fd-fdd324d50f24)
 
 ## Высокоуровневая архитектура
 ![image](https://github.com/user-attachments/assets/551c6b25-75d2-47c7-837e-f98da6d50d4f)
@@ -35,7 +35,7 @@
 Защита данных | Шифрование данных, аутентификация команд, блокировка несанкционированного доступа.
 
 ## Расширенные диаграммы функциональных сценариев
-![image](https://github.com/user-attachments/assets/002e4507-de8f-4d8a-abb6-8b5752b2e966)
+![image](https://github.com/user-attachments/assets/633f6cf7-1f0b-41ec-8879-1f9a16c5fa4b)
 
 ## Цели и предположения безопасности
 Цели безопасности:
