@@ -35,7 +35,7 @@
 Модуль предварительной обработки | Фильтрация шумов и выбросов, первичная агрегация данных и обнаружение локальных сбоев
 
 ## Расширенные диаграммы функциональных сценариев
-![image](https://github.com/user-attachments/assets/01dffb6a-6fba-44b9-81f4-4ec7117e2e91)
+![image](https://github.com/user-attachments/assets/992fecf4-4bf1-4353-938c-22777cd8b5c4)
 
 
 ## Цели и предположения безопасности
@@ -57,9 +57,9 @@
 | Обновление |Применена неаутентичная прошивка; Аутентичная прошивка привела к любому из: - Устройство превратилось в необновляемый кирпич - Устройство стало допускать любую прошивку - Устройство перестало проходить общесистемные (внешние) положительные тесты. - Устройство перестало реагировать на внешние общесистемные (внешние) негативные тесты | Средний  | 3 |
 
 ## Негативные сценарии
-![image](https://github.com/user-attachments/assets/659f9982-8e4c-4427-ab00-f2baed3ae240)
-![image](https://github.com/user-attachments/assets/5f2ac628-9260-4fc0-b030-b824bd0a5110)
-![image](https://github.com/user-attachments/assets/4d18e62e-838e-412a-b9bc-ba1ff6bad0d0)
+![image](https://github.com/user-attachments/assets/b37e1846-87ef-47ef-bc75-12c5a97854e1)
+![image](https://github.com/user-attachments/assets/cc0ef797-b51d-43d2-b7aa-dff91b1ed5d3)
+![image](https://github.com/user-attachments/assets/d24545db-7395-4ce4-8dde-223aa5cf3176)
 
 ## Политика архитектуры
 ![image](https://github.com/user-attachments/assets/3e1303aa-c178-449d-b7ad-2fcd70034bb7)
@@ -75,3 +75,6 @@
 Система диагностики | Не доверенный | SS | Компрометация не приводит к нарушению целей
 Журналирование и аудит | Не доверенный | SM | Компрометация не приводит к нарушению целей
 Модуль предварительной обработки | Повышающий доверие | SS | Компрометация приводит к нарушению целей 1 и 2
+
+## Политика безопасности
+![image](https://github.com/user-attachments/assets/884e5c59-8bbc-47cb-8658-ddcf8a7bb7f9)
