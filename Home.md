@@ -62,7 +62,7 @@
 ![image](https://github.com/user-attachments/assets/d24545db-7395-4ce4-8dde-223aa5cf3176)
 
 ## Политика архитектуры
-![image](https://github.com/user-attachments/assets/3e1303aa-c178-449d-b7ad-2fcd70034bb7)
+![image](https://github.com/user-attachments/assets/85e3659c-628c-4349-99f6-dc236c6bfa83)
 
 ## Таблица доменов безопасности системы
 Домен безопасности | Уровень доверия | Оценка сложности и размера домена | Обоснование
