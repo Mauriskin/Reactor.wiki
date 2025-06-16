@@ -77,5 +77,30 @@
 Журналирование и аудит | Не доверенный | SM | Компрометация не приводит к нарушению целей
 Модуль предварительной обработки | Повышающий доверие | SS | Компрометация приводит к нарушению целей 1 и 2
 
+## Код политики
+        def _is_authorized(self, event: Event) -> bool:
+
+            # УД может отправлять команды только в СУЗ
+            if event.source == "UD" and event.destination == "SUZ" and event.operation == "send_command":
+                return True
+
+            # Передача ответа от СУЗ в УД
+            if event.source == "SUZ" and event.destination == "UD" and event.operation in ["status"]:
+                return True
+
+            # УД может отправлять данные только в Верификатор
+            if event.source == "UD" and event.destination == "Verifier" and event.operation in ["report", "notify"]:
+                return True
+
+            # Модуль предварительной обработки передает данные от датчиков и их статус в УД
+            if event.source == "Preprocessing" and event.destination == "UD" and event.operation in ["detection_data", "status"]:
+                return True
+
+            # Верификатор передает обновление и авторизационные данные в УД
+            if event.source == "Verifier" and event.destination == "UD" and event.operation in ["update", "authorize"]:
+                return True
+
+            return False
+
 ## Политика архитектуры с монитором
 ![image](https://github.com/user-attachments/assets/884e5c59-8bbc-47cb-8658-ddcf8a7bb7f9)
