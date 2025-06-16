@@ -59,7 +59,8 @@
 ## Негативные сценарии
 ![image](https://github.com/user-attachments/assets/b37e1846-87ef-47ef-bc75-12c5a97854e1)
 ![image](https://github.com/user-attachments/assets/cc0ef797-b51d-43d2-b7aa-dff91b1ed5d3)
-![image](https://github.com/user-attachments/assets/d24545db-7395-4ce4-8dde-223aa5cf3176)
+![image](https://github.com/user-attachments/assets/348574d5-53e4-474e-89b1-e0d689a12f43)
+
 
 ## Политика архитектуры
 ![image](https://github.com/user-attachments/assets/85e3659c-628c-4349-99f6-dc236c6bfa83)
